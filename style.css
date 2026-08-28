@@ -1,0 +1,735 @@
+```css
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7fb;
+    color: #333;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 50px;
+
+    background-color: white;
+
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e75480;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e75480;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 75vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #fff7fb,
+        #ffe4ef
+    );
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tag {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #e75480;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 78px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.hero-subtitle {
+    font-size: 21px;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 15px 28px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #e75480;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #e75480;
+    border: 2px solid #e75480;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+section {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+section h2 {
+    font-size: 36px;
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.product {
+    background-color: white;
+
+    width: 280px;
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.product img {
+    width: 100%;
+    height: 210px;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+}
+
+.product h3 {
+    font-size: 23px;
+    color: #e75480;
+    margin-bottom: 10px;
+}
+
+.product p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e75480 !important;
+    margin: 15px 0;
+}
+
+.product button {
+    background-color: #e75480;
+    color: white;
+
+    border: none;
+
+    padding: 12px 24px;
+
+    font-size: 16px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.product button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    background-color: white;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #666;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    background-color: #fff0f5;
+}
+
+.contact p {
+    margin: 15px 0 25px;
+    color: #666;
+}
+
+.contact button {
+    background-color: #e75480;
+    color: white;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    font-size: 16px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    background-color: #222;
+
+    color: white;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 55px 20px;
+    }
+
+}
+```
+```css id="e6qv3a"
+/* =========================
+   PRODUCT SECTION
+========================= */
+
+.treats {
+    background-color: #fff7fb;
+}
+
+.section-subtitle {
+    color: #777;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.product-placeholder {
+    height: 210px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fff0f5;
+
+    border-radius: 12px;
+
+    font-size: 70px;
+
+    margin-bottom: 15px;
+}
+```
+```css
+/* =========================
+   PRODUCT CARD UPGRADE
+========================= */
+
+.product {
+    position: relative;
+    overflow: hidden;
+}
+
+.product::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #e75480;
+}
+
+.product h3 {
+    margin-top: 8px;
+}
+
+.product button {
+    width: 100%;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.product img {
+    transition: transform 0.4s ease;
+}
+
+.product:hover img {
+    transform: scale(1.05);
+}
+
+.product-placeholder {
+    transition: transform 0.4s ease;
+}
+
+.product:hover .product-placeholder {
+    transform: scale(1.05);
+}
+```
+```css
+/* =========================
+   EXTRA MOBILE POLISH
+========================= */
+
+@media (max-width: 700px) {
+
+    /* Navigation */
+    .navbar {
+        padding: 15px 18px;
+    }
+
+    .logo {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+
+    /* Hero */
+    .hero {
+        min-height: 65vh;
+        padding: 55px 18px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-tag {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero-subtitle {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+
+    /* Products */
+    .products {
+        gap: 20px;
+    }
+
+    .product {
+        width: 100%;
+        max-width: 330px;
+    }
+
+
+    /* About */
+    .about-content {
+        padding: 0 5px;
+    }
+
+
+    /* Contact */
+    .contact-options {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+}
+```
+```css
+/* =========================
+   SMOOTH ANIMATIONS
+========================= */
+
+.hero-content {
+    animation: heroFade 1s ease forwards;
+}
+
+.product {
+    animation: cardFade 0.8s ease forwards;
+}
+
+.about-content {
+    animation: aboutFade 1s ease forwards;
+}
+
+.contact-content {
+    animation: contactFade 1s ease forwards;
+}
+
+
+/* Hero animation */
+@keyframes heroFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Product animation */
+@keyframes cardFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* About animation */
+@keyframes aboutFade {
+
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* Contact animation */
+@keyframes contactFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+```
+```css id="u8k2pa"
+/* =========================
+   NAVBAR POLISH
+========================= */
+
+.navbar {
+    transition: all 0.3s ease;
+}
+
+.logo {
+    white-space: nowrap;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.03);
+}
+
+.nav-links a {
+    position: relative;
+    padding: 5px 0;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background-color: #e75480;
+
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* Better mobile navigation */
+
+@media (max-width: 700px) {
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+}
+``
+/* =========================
+   FOOTER UPGRADE
+========================= */
+
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 50px 20px 20px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.footer-brand {
+    text-align: left;
+}
+
+.footer-brand h3 {
+    color: #ff8fb3;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.footer-brand p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ff8fb3;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 35px auto 0;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+
+/* FOOTER MOBILE */
+
+@media (max-width: 700px) {
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-brand {
+        text-align: center;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}`
